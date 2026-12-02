@@ -1,0 +1,25 @@
+filters:
+  and:
+    - file.inFolder("01-Projects")
+    - 'file.ext == "md"'
+views:
+  - type: table
+    name: Active projects
+    filters:
+      and:
+        - 'status != "done"'
+        - 'status != "parked"'
+    order:
+      - file.name
+      - status
+      - next_action
+      - blocker
+      - deadline
+  - type: table
+    name: Blocked
+    filters:
+      and:
+        - 'blocker != ""'
+    order:
+      - file.name
+      - blocker

@@ -1,0 +1,6 @@
+{"level": 4, "use": "personal", "core": "a balloon to tap and pop; coin count as hero; the latest Julius Caesar quote earned with each coin", "asked": "none", "theme": null, "manner": null, "build": "pushups", "ideas": [
+{"name": "Big balloon hero", "body": "count layout: coin total top, one large flat balloon, quote line under it", "move": "symbol", "holds": "balloon = the tap target, quote text = last coin's reward", "own": false, "rows": "none", "fit": 5, "calm": false},
+{"name": "Balloon and coin pile", "body": "next layout: balloon left, coin count right as digits, quote below", "move": "digits", "holds": "digits = coins, balloon = tap", "own": false, "rows": "none", "fit": 4, "calm": false},
+{"name": "Coin stack bars", "body": "level layout: bar of coins toward next ten, balloon above", "move": "bars", "holds": "bar = progress to next 10 coins", "own": false, "rows": "none", "fit": 3, "calm": false},
+{"name": "Quiet type only", "body": "type and one box: coins number, quote, Pop button", "move": "digits", "holds": "number = coins, button = pop", "own": false, "rows": "none", "fit": 3, "calm": true}
+]}
